@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vibe in Values</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0d0f">
+<link rel="stylesheet" href="vibe-in-values.css">
+</head>
+<body>
+<div id="splash"><div class="st"><img class="mk" alt="Halaphoria logo" src="logo-mark.webp"><img class="nm" alt="Halaphoria - High, Redifined" src="logo-name.webp"></div></div>
+<main>
+<div id="topLogo" style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px"><div style="display:flex;align-items:center;gap:6px;min-width:0"><img id="tlMk" alt="" style="height:44px;width:auto"><img id="tlNm" alt="Halaphoria - High, Redifined" style="height:44px;width:auto"></div><img id="tlWafy" alt="Wafy Wafiyya State Arts Fest 2026" style="height:38px;width:auto;margin-left:auto" src="wafy-logo.webp"></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px"><div style="display:flex;align-items:center;gap:10px;min-width:0"><h1 style="margin:0">Vibe in Values</h1><a href="https://www.instagram.com/wafyfest.ettikulam?evlk=MTVncDh2azE4bDB2Mw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;border:1px solid var(--bd);color:var(--tx);flex:none"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/share/1Ha4iwCmWY/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;border:1px solid var(--bd);color:var(--tx);flex:none"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg></a></div><button id="adminBtn" hidden>⚙️ Admin</button></div>
+
+<div class="tabs"><button class="tab on" id="tabP">📰 പബ്ലിഷ് · Publish</button><button class="tab" id="tabQ">❓ ഡൗട്ട്സ് · Doubts</button></div>
+
+<div id="viewP">
+<div class="card" id="lock" hidden>
+ <h2>Admin password</h2>
+ <input id="pw" type="password" inputmode="numeric" autocomplete="off" placeholder="Password">
+ <button class="pri" id="pwBtn">Open</button> <span class="small" id="pwSt"></span>
+</div>
+
+<div class="card" id="admin" hidden>
+ <h2>Admin panel · Add today’s post</h2>
+ <input id="pt" placeholder="Title (any language)">
+ <textarea id="pi" style="min-height:70px" placeholder="💡 ആശയം · Idea / concept of this post (optional) — what should the post say? AI will use it."></textarea>
+ <textarea id="pb" placeholder="Write in any language (Malayalam, English, Arabic, Manglish…)"></textarea>
+ <div class="small">📷 ഫോട്ടോകൾ · Photos (optional)</div>
+ <input id="pf" type="file" accept="image/*" multiple><div class="thumbs" id="thumbs"></div>
+ <button id="photoBtn">📷 ഫോട്ടോ മാത്രം ചേർക്കുക · Add photos only</button> <button class="pri" id="addBtn">Translate &amp; publish</button> <span class="small" id="addSt"></span>
+ <div id="prev" class="raw" hidden style="margin-top:12px"></div>
+ <div style="margin-top:14px"><button id="histBtn">📜 History · ഹിസ്റ്ററി (0)</button></div>
+ <div id="hist" hidden style="margin-top:10px"></div>
+</div>
+
+<div id="posts"></div>
+<div id="gal" hidden><h2 style="margin:22px 0 10px">📷 ഫോട്ടോകൾ · Photos</h2><div class="grid" id="grid"></div></div>
+</div>
+
+<div id="lb" hidden><img id="lbi" alt=""></div>
+
+<div id="viewQ" hidden>
+
+<div class="card">
+ <h2>Ask a question · اسأل · ചോദിക്കൂ</h2>
+ <textarea id="q" placeholder="Ask anything about Vibe in Values…"></textarea>
+ <div class="askrow"><button class="pri" id="askBtn">Ask AI</button>
+ <label class="lang">🌐 Language · ഭാഷ <select id="lang"><option value="auto">Auto · ഓട്ടോ</option><option value="ar">العربية · Arabic</option><option value="ml">മലയാളം · Malayalam</option><option value="en">English</option></select></label>
+ <button type="button" id="hadBtn" class="chip" aria-pressed="false">📖 Hadith · ഹദീസ്</button></div>
+ <div class="ans" id="ans" hidden></div>
+</div>
+</div>
+</main>
+<script src="vibe-in-values.js"></script>
+</body>
+</html>
